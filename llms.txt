@@ -1,0 +1,20 @@
+# Pâtisserie Siham — Chef Pâtissière à Tanger
+
+> Chef Pâtisserie Tanger : pâtisserie marocaine et moderne à Tanger, par Siham.
+> Catalogue de 27 produits (pâtisserie uniquement), avec prix affichés sur le site.
+> Commandes via WhatsApp en un clic.
+> Site : https://chef-patisserie-tanger.onrender.com/
+
+## Produits
+- Cheesecake
+- Cake design (gâteaux sur mesure)
+- Kaab el Ghazal (cornes de gazelle)
+- Tartes françaises
+- Macarons
+- Gâteaux de mariage / occasions, conçus sur commande
+- Pâtisserie marocaine et moderne
+
+## Commande
+- Catalogue complet avec prix sur le site
+- Commande via WhatsApp depuis chaque produit
+- Ville : Tanger, Maroc
