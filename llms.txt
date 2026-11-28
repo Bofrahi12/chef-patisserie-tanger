@@ -14,6 +14,16 @@
 - Gâteaux de mariage / occasions, conçus sur commande
 - Pâtisserie marocaine et moderne
 
+## Pages par spécialité (FR + AR)
+- Cheesecake à Tanger : /fr/cheesecake-tanger.html — تشيز كيك في طنجة : /ar/cheesecake-tanger.html
+- Cake design à Tanger : /fr/cake-design-tanger.html — كيك ديزاين في طنجة : /ar/cake-design-tanger.html
+- Gâteau de mariage à Tanger : /fr/gateau-mariage-tanger.html — كيك العرس في طنجة : /ar/gateau-mariage-tanger.html
+- Gâteau d'anniversaire à Tanger : /fr/gateau-anniversaire-tanger.html — كيك عيد الميلاد في طنجة : /ar/gateau-anniversaire-tanger.html
+- Verrines sucrées à Tanger : /fr/verrines-tanger.html — فيرين في طنجة : /ar/verrines-tanger.html
+- Cupcakes à Tanger : /fr/cupcakes-tanger.html — كاب كيك في طنجة : /ar/cupcakes-tanger.html
+- Cake pops & Magnum à Tanger : /fr/cake-pops-magnum-tanger.html — بوبس كيك وماغنوم في طنجة : /ar/cake-pops-magnum-tanger.html
+- Pâtisserie marocaine à Tanger : /fr/patisserie-marocaine-tanger.html — حلويات مغربية في طنجة : /ar/patisserie-marocaine-tanger.html
+
 ## Commande
 - Catalogue complet avec prix sur le site
 - Commande via WhatsApp depuis chaque produit
