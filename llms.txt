@@ -1,18 +1,67 @@
 # Pâtisserie Siham — Chef Pâtissière à Tanger
 
-> Chef Pâtisserie Tanger : pâtisserie marocaine et moderne à Tanger, par Siham.
-> Catalogue de 27 produits (pâtisserie uniquement), avec prix affichés sur le site.
-> Commandes via WhatsApp en un clic.
-> Site : https://chef-patisserie-tanger.onrender.com/
+> «Chef Pâtisserie Tanger» (Pâtisserie Siham / باتيسري سيهام) : pâtisserie marocaine et moderne à Tanger, par la Cheffe Siham — 5 ans d'expérience. Catalogue de 27 produits sucrés uniquement, avec prix affichés en dirhams. Signature : le cheesecake San Sebastián (basque). Commandes via WhatsApp en un clic. Site : https://chef-patisserie-tanger.onrender.com/
 
-## Produits
-- Cheesecake
-- Cake design (gâteaux sur mesure)
-- Kaab el Ghazal (cornes de gazelle)
-- Tartes françaises
-- Macarons
-- Gâteaux de mariage / occasions, conçus sur commande
-- Pâtisserie marocaine et moderne
+## La Cheffe
+- Siham, chef-pâtissière à Tanger, 5 ans d'expérience en pâtisserie française moderne et pâtisserie marocaine traditionnelle.
+- Base : Aouama, Tanger (aucune adresse de rue publiée).
+- Spécialités (7) : cake design, gâteau italien, pops cake, cupcake, verrine, magnum, happiness cups (cups of happiness — أكواب السعادة).
+- Signature : Cheesecake San Sebastián — recette basque originale, dessus caramélisé, cœur crémeux qui fond ; 280 DH pour 8 personnes.
+- Instagram : https://www.instagram.com/chef.patisserie.tanger
+
+## Contact et commande
+- WhatsApp / téléphone : +212 647 381 609 (https://wa.me/212647381609)
+- Ville : Tanger, Maroc
+- Commande : choisir dans le catalogue du site, ajouter au panier, confirmer en un message WhatsApp.
+- Délais : gâteaux sur commande au moins 48 heures à l'avance ; mariages et grandes occasions au moins 7 jours à l'avance, acompte 30 %.
+- Livraison : partout à Tanger, 25 DH ; gratuite dès 300 DH de commande. Retrait possible sur rendez-vous WhatsApp.
+- Paiement : à la livraison pour les commandes classiques ; acompte 30 % pour les mariages et les grandes commandes.
+- Produits du jour : selon disponibilité — confirmer avec la Cheffe.
+
+## Catalogue — 27 produits, prix en dirhams (MAD)
+### Cheesecakes — 8 personnes
+- Cheesecake San Sebastián (Basque) — 280 DH — le N°1 : visage caramélisé et cœur crémeux qui fond, recette basque originale.
+- Cheesecake Lotus Biscoff — 300 DH — base biscuitée, crème Lotus et sauce caramel.
+- Cheesecake Pistache — 320 DH — crème pistache premium et pistaches concassées.
+
+### Gâteaux sur mesure (cake design)
+- Bride Squad cake (toudi3 al 3ozobiya) — 650 DH (8 personnes) — gâteau d'enterrement de vie de jeune fille, dessin de la mariée et ses amies.
+- Gâteau photo personnalisé — 250 DH (2 personnes + cupcakes) — photo imprimée sur le gâteau, pour anniversaires et mariages.
+- Drip Cake de célébration — dès 150 DH — 2 pers. 150 DH, 4 pers. 230 DH, 8 pers. 290 DH, 12 pers. 380 DH.
+- Birthday Queen cake (avec couronne) — 340 DH (8 personnes) — gâteau rose royal avec couronne argentée.
+- Cake design thème enfant — dès 300 DH (2 personnes) — personnage préféré de l'enfant (Stitch, princesses, héros...).
+- Gâteau doré classique — dès 260 DH (2 personnes) — blanc et doré, perles dorées et couronne.
+- Number / Letter Cake — 300 DH (une lettre ou un chiffre, 8 personnes) — décoré de fruits, macarons et fleurs.
+- Classique sur mesure — dès 250 DH (2 à 20 personnes) — layer cake vanille, chocolat ou fraise, avec nom et message.
+- Premium sur mesure — dès 350 DH (10 à 12 personnes) — design plus riche, double parfum, fruits, chocolat ou fleurs.
+
+### Gâteaux de mariage
+- Gâteau de mariage 2 étages — dès 1 600 DH (jusqu'à 50 invités), livraison et installation en salle à Tanger.
+- Gâteau de mariage 3 étages — dès 2 800 DH (jusqu'à 120 invités).
+- Gâteau de mariage 5 étages — dès 4 900 DH (jusqu'à 300 invités).
+- Buffet complet de douceurs — prix sur demande (plateaux marocains + pièces modernes).
+
+### Verrines, cupcakes et miniatures
+- Verrines assorties ×12 — 200 DH — couches fruits, chocolat et tiramisu.
+- Verrines premium ×12 — 280 DH — fruits rouges, pistache et Lotus.
+- Cupcakes ×12 — 180 DH — crème et perles comestibles, couleurs et parfums au choix.
+- Cups of happiness ×6 — 120 DH — couches de crème, gâteau et fruits frais.
+- Cake pops ×12 — 150 DH — sur bâtonnets, enrobés de chocolat coloré.
+- Magnum cakesicles ×6 — 180 DH — gâteau en forme de Magnum, chocolat brillant et doré.
+
+### Pâtisserie française
+- Fraisier — 280 DH (gâteau 8 personnes) — crème mousseline légère et fraises fraîches.
+- Entremets pistache — 130 DH (mini-pack de 4) — mousse pistache sur base croustillante.
+- Royal chocolat — 270 DH (gâteau 8 personnes) — mousse chocolat noir et praliné croustillant.
+- Macarons français, boîte de 12 — 120 DH — vanille, fraise, pistache, citron et chocolat.
+- Tartelettes aux fruits de saison — 20 DH la pièce — fraise et kiwi.
+- Éclair au chocolat — 18 DH la pièce — pâte à choux et crème chocolat.
+- Millefeuille vanille — 20 DH la pièce — feuilletage croustillant et crème vanille bourbon.
+
+### Pâtisserie marocaine (au kilogramme)
+- Cornes de gazelle (Kaab el Ghazal) aux amandes — 280 DH/kg — pâte fine, farce aux amandes et fleur d'oranger.
+- Briouates amandes et miel — 180 DH/kg — feuille fine, farce aux amandes, frites et mielleuses.
+- Ghriba aux amandes — 130 DH/kg — sablée aux amandes et au beurre, classique du thé à la menthe.
 
 ## Pages par spécialité (FR + AR)
 - Cheesecake à Tanger : /fr/cheesecake-tanger.html — تشيز كيك في طنجة : /ar/cheesecake-tanger.html
@@ -24,7 +73,17 @@
 - Cake pops & Magnum à Tanger : /fr/cake-pops-magnum-tanger.html — بوبس كيك وماغنوم في طنجة : /ar/cake-pops-magnum-tanger.html
 - Pâtisserie marocaine à Tanger : /fr/patisserie-marocaine-tanger.html — حلويات مغربية في طنجة : /ar/patisserie-marocaine-tanger.html
 
-## Commande
-- Catalogue complet avec prix sur le site
-- Commande via WhatsApp depuis chaque produit
-- Ville : Tanger, Maroc
+## FAQ
+- Comment commander ? Choisir dans le catalogue, ajouter au panier, puis « Commander sur WhatsApp » — le message arrive directement à la Cheffe (+212 647 381 609) avec le détail et le total.
+- Les prix sont-ils définitifs ? Les prix affichés sont les prix pratiqués à Tanger pour ce type de produit ; le prix final est confirmé avec la Cheffe sur WhatsApp selon la taille, le design et la décoration, avant tout engagement.
+- Quel délai de préparation ? Produits du jour : selon disponibilité. Gâteaux sur commande : 48 heures minimum. Mariages et grandes occasions : 7 jours minimum.
+- Livrez-vous hors de Tanger ? Livraison normale dans Tanger. Pour les grandes occasions et mariages hors ville, contacter la Cheffe sur WhatsApp pour étudier la possibilité et le prix.
+- Peut-on mettre une photo ou un nom sur le gâteau ? Oui — le gâteau sur mesure est la spécialité de la Cheffe : envoyer la photo ou l'idée sur WhatsApp, elle confirme design, prix et délai (48 heures minimum).
+- Comment commander un buffet ? Envoyer sur WhatsApp le nombre d'invités et la date ; elle prépare une offre sur mesure (plateaux, présentation, service).
+- Comment payer ? Paiement à la livraison pour les commandes classiques. Mariages et grandes commandes : acompte de 30 % pour confirmer, le reste à la livraison.
+- Quel est le prix d'un cheesecake à Tanger chez Siham ? San Sebastián 280 DH, Lotus 300 DH, Pistache 320 DH — chaque cheesecake sert 8 personnes.
+
+## Témoignages publiés sur le site
+- « كعكة العرس ديالي كانت تحفة — طابقين بالورد الأبيض، والضيوف كاملين سولوني على الشيف. »
+- « التشيز كيك الباسكي عندها ما كاينش بحالو في طنجة — كريمي من الداخل ومحمّر من برا. وليت كنطلبو في كل مناسبة. »
+- « الكيك الدريب بالشوكولاتة ولّى هو الطلب الثابت عندنا في أعياد الميلاد. كننصح بها أي وحدة كتقلب على الجودة. »
